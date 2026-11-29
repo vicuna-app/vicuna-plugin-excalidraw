@@ -1,0 +1,25 @@
+{
+  "id": "excalidraw",
+  "name": "Excalidraw Canvas",
+  "version": "1.0.0",
+  "description": "Let Work agents draw, edit and export hand-drawn style diagrams on a live Excalidraw canvas (27 MCP tools, PNG/SVG export, screenshots). Bundled binary: no Node.js needed.",
+  "icon": "excalidraw.svg",
+  "mcpServers": [
+    {
+      "id": "canvas",
+      "label": "Excalidraw Canvas",
+      "description": "Live diagram canvas on http://127.0.0.1:3917 (open it in the Browser tab to watch). Runs mcp-excalidraw-server 2.2.0.",
+      "type": "stdio",
+      "binaries": {
+        "linux-x86_64": "excalidraw-mcp-linux-x86_64.gz",
+        "linux-aarch64": "excalidraw-mcp-linux-aarch64.gz",
+        "macos-aarch64": "excalidraw-mcp-macos-aarch64.gz",
+        "macos-x86_64": "excalidraw-mcp-macos-x86_64.gz",
+        "windows-x86_64": "excalidraw-mcp-windows-x86_64.exe.gz"
+      },
+      "env": {
+        "EXPRESS_SERVER_URL": "http://127.0.0.1:3917"
+      }
+    }
+  ]
+}
