@@ -1,6 +1,6 @@
 # Excalidraw Canvas for Vicuna
 
-A [Vicuna](https://github.com/anslwy/vicuna) plugin that gives Work agents a live
+A [Vicuna](https://github.com/vicuna-app/vicuna) plugin that gives Work agents a live
 [Excalidraw](https://excalidraw.com)-style canvas through
 [mcp-excalidraw-server](https://github.com/yctimlin/mcp_excalidraw) (MIT, by yctimlin):
 27 MCP tools to create, edit, group, align and describe elements, convert Mermaid,
@@ -13,7 +13,7 @@ to unpack its cache on first run.
 ## Install
 
 1. Vicuna **0.1.3-dev.20261129005836** or newer (gzipped plugin binaries).
-2. Settings → Plugins → paste `anslwy/vicuna-plugin-excalidraw` → Install.
+2. Settings → Plugins → paste `vicuna-app/vicuna-plugin-excalidraw` → Install.
 3. Approve the MCP server, then turn on **Excalidraw Canvas** in the composer's MCP menu.
 4. Optional: open `http://127.0.0.1:3917` in Vicuna's Browser tab to watch the canvas live.
 
